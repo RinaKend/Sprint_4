@@ -1,7 +1,6 @@
-import org.openqa.selenium.firefox.FirefoxDriver;
-import pageObjects.MainPage;
-import pageObjects.OrderPage;
-import pageObjects.RentInfoPage;
+import ru.yandex.praktikum.pages.MainPage;
+import ru.yandex.praktikum.pages.OrderPage;
+import ru.yandex.praktikum.pages.RentInfoPage;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
@@ -69,7 +68,7 @@ public class MakeOrderTest {
 
     //Тест: успешный заказ по кнопке "Заказать" ввверху страницы
     @Test
-    public void TestHeaderOrderButton() {
+    public void checkHeaderOrderButtonSucessfullOrder() {
         MainPage mainPade = new MainPage(driver);
         mainPade.openMainPage();
         mainPade.clickCookieButton();
@@ -87,7 +86,7 @@ public class MakeOrderTest {
 
     //Тест: успешный заказ по кнопке "Заказать" внизу страницы
     @Test
-    public void TestLowerOrderButton() {
+    public void checkLowerOrderButtonSucessfullOrder() {
         MainPage mainPade = new MainPage(driver);
         mainPade.openMainPage();
         mainPade.clickCookieButton();

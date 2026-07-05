@@ -1,5 +1,4 @@
-import org.openqa.selenium.firefox.FirefoxDriver;
-import pageObjects.MainPage;
+import ru.yandex.praktikum.pages.MainPage;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;

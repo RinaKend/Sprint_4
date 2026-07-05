@@ -1,4 +1,4 @@
-package pageObjects;
+package ru.yandex.praktikum.pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
